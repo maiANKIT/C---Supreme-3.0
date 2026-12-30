@@ -33,7 +33,7 @@ int main()
     cin>>s;
 
     int i = 0;
-    printPermutation(str, i);
+    printPermutation(s, i);
 
    return 0;
 }

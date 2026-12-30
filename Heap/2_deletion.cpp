@@ -100,6 +100,34 @@ class Heap{
 
 };
 
+void heapify(int *arr, int n, int index){
+
+    int leftIndex = 2*index;
+    int rightIndex = 2*index + 1;
+
+    int largestKaIndex = index;
+
+    //teeno me se max lao
+    if(leftIndex <= n && arr[leftIndex] > arr[largestKaIndex]){
+        largestKaIndex = leftIndex;
+    }
+    if(rightIndex <= n && arr[rightIndex] > arr[largestKaIndex]){
+        largestKaIndex = rightIndex;
+    }
+
+    if(index != largestKaIndex){
+
+        swap(arr[index], arr[largestKaIndex]);
+
+        index = largestKaIndex;
+
+        //recursion
+        heapify(arr, n, index);
+
+    }
+
+}
+
 //deletion hmsha root node se hoga
 //lets say root node delete krna h toh
 //root ko replace karenge by right most root node se

@@ -68,7 +68,6 @@ void levelorderTraversal(Node *root)
 
             if (front->left != NULL)
             {
-
                 q.push(front->left);
             }
 
