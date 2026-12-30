@@ -128,6 +128,16 @@ void heapify(int *arr, int n, int index){
 
 }
 
+void buildHeap(int arr[], int n){
+
+    for(int i = n / 2; i>0; i--){
+
+        heapify(arr, n, i);
+        
+    }
+
+}
+
 //deletion hmsha root node se hoga
 //lets say root node delete krna h toh
 //root ko replace karenge by right most root node se
